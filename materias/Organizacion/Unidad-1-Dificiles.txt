@@ -1,0 +1,127 @@
+p : ¿Cuáles de las siguientes características definen a un proyecto según la gestión de software?
+oc : Temporalidad con inicio y fin definidos
+oc : Unicidad del resultado
+oc : Objetivos claros y medibles
+oi : Repetición de procesos sin variaciones
+oi : Producción en serie idéntica sin cambios
+
+p : ¿Qué elementos pueden considerarse entregables de un proyecto?
+oc : Producto tangible creado para el cliente
+oc : Servicio que habilite una nueva función de negocio
+oc : Documento final de investigación con conclusiones
+oi : Procesos rutinarios de mantenimiento
+
+p : Selecciona las actividades propias de la fase de inicio del ciclo de vida de un proyecto
+oc : Identificación de interesados
+oc : Definición de objetivos y viabilidad
+oi : Ejecución de pruebas unitarias
+oi : Documentación de lecciones aprendidas
+oc : Redacción del acta de constitución
+
+p : ¿Qué factores conforman las restricciones clásicas de un proyecto según PMBOK?
+oc : Alcance
+oc : Cronograma
+oc : Presupuesto
+oc : Calidad
+oi : Lenguaje de programación
+oi : Ubicación geográfica del cliente
+
+p : ¿Cuáles son ejemplos de proyectos según la guía?
+oc : Construcción de una planta industrial
+oc : Desarrollo de un nuevo sistema de información
+oc : Implementación de un cambio en procesos de negocio
+oi : Servicio de soporte técnico recurrente
+
+p : ¿Qué prácticas son esenciales en la gestión de interesados?
+oc : Identificar interesados internos y externos
+oc : Gestionar expectativas conflictivas
+oc : Mantener comunicación proactiva y efectiva
+oi : Restringir información solo al patrocinador
+
+p : ¿Qué herramientas se consideran de gestión de proyectos de software?
+oc : Jira
+oc : Trello
+oc : Microsoft Project
+oi : Photoshop
+oi : AutoCAD
+
+p : Selecciona las que son herramientas de control de versiones
+oc : Git
+oc : GitHub
+oc : GitLab
+oc : Bitbucket
+oi : Notion
+
+p : ¿Qué beneficios aporta la Guía PMBOK?
+oc : Marco estandarizado de buenas prácticas
+oc : Organización en grupos de procesos y áreas de conocimiento
+oi : Plantillas obligatorias para cada tipo de proyecto
+oc : Terminología común para equipos globales
+
+p : Dentro del ciclo de vida, ¿qué acciones son parte de la fase de monitoreo y control?
+oc : Seguimiento del progreso
+oc : Gestión de cambios en el alcance
+oc : Medición de desempeño
+oi : Entrega de producto al cliente
+
+p : ¿Cuáles de los siguientes son interesados típicos en un proyecto?
+oc : Cliente o usuario final
+oc : Patrocinador
+oc : Oficina de Gestión de Proyectos
+oc : Equipo de desarrollo
+oi : Competidores del mercado sin relación
+
+p : ¿Qué objetivos se persiguen al integrar visión de negocio y tecnología?
+oc : Equilibrar calidad, costo y tiempo
+oc : Alinear el proyecto con la estrategia organizacional
+oi : Reducir la comunicación con los interesados
+
+p : ¿Qué procesos pertenecen al grupo de Ejecución en PMBOK?
+oc : Dirigir y gestionar el trabajo del proyecto
+oc : Gestionar la calidad
+oc : Desarrollar el equipo del proyecto
+oi : Cerrar el proyecto
+
+p : Selecciona las áreas de conocimiento del PMBOK
+oc : Gestión de la Integración
+oc : Gestión del Alcance
+oc : Gestión de los Riesgos
+oc : Gestión de las Adquisiciones
+oi : Gestión de Publicidad
+
+p : ¿Qué herramientas se usan para integración y entrega continua (CI/CD)?
+oc : Jenkins
+oc : GitHub Actions
+oc : GitLab CI/CD
+oc : CircleCI
+oi : Excel
+
+p : ¿Cuáles son características clave de las herramientas de gestión de desarrollo de software?
+oc : Colaboración en tiempo real
+oc : Integración con otras herramientas
+oc : Escalabilidad
+oi : Dependencia de un único dispositivo local
+oc : Accesibilidad desde múltiples ubicaciones
+
+p : En un ciclo de vida adaptativo, ¿qué se hace en cada iteración?
+oc : Definir el alcance detallado al inicio de la iteración
+oc : Desarrollar entregables incrementales
+oi : Cerrar permanentemente el proyecto tras cada iteración
+
+p : ¿Qué entregables pertenecen a la fase de cierre?
+oc : Documentación de lecciones aprendidas
+oc : Firma del acta de aceptación
+oc : Liberación de recursos
+oi : Desarrollo de nuevos módulos de software
+
+p : ¿Qué aspectos deben evaluarse en la factibilidad económica de un proyecto de software?
+oc : Costos estimados
+oc : Plazos de ejecución
+oc : Recursos disponibles
+oi : Preferencias personales del desarrollador
+
+p : ¿Qué actividades corresponden a la planificación del proyecto?
+oc : Desarrollo del plan de trabajo
+oc : Estimación de costos y recursos
+oc : Definición del cronograma
+oi : Capacitación a usuarios finales

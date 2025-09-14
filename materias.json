@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Organizacion",
+    "files": ["Unidad-1.txt", "Unidad-1-Dificiles.txt", "Unidad-2.txt"]
+  },
+  {
+    "name": "Legislacion",
+    "files": ["Unidad-1.txt"]
+  }
+
+]

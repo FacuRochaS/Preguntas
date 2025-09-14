@@ -1,0 +1,249 @@
+p : ¿Qué define a un proyecto en términos de temporalidad?
+oi : Que se repite indefinidamente
+oi : Que no tiene fecha de fin
+oc : Que tiene inicio y final definidos
+
+p : ¿Cuál de estos NO es un ejemplo de proyecto?
+oi : Construcción de un edificio
+oi : Desarrollo de un nuevo software
+oc : Mantenimiento rutinario de servidores
+
+p : ¿Qué significa que el resultado de un proyecto sea único?
+oi : Que debe ser irrepetible en todos los aspectos
+oc : Que produce un producto o servicio con características específicas que lo diferencian
+oi : Que no puede utilizar componentes estándar
+
+p : ¿Qué implica la gestión de proyectos?
+oi : Solo programar el software
+oc : Aplicar conocimientos, habilidades, herramientas y técnicas para cumplir requisitos
+oi : Redactar exclusivamente documentación
+
+p : ¿Cuál de estas opciones corresponde a una restricción típica de un proyecto?
+oc : Presupuesto
+oi : Opinión de los usuarios sin medir
+oi : Color del logo de la empresa
+
+p : Según el material, ¿qué sucede si se acorta el cronograma de un proyecto?
+oi : Se reduce el alcance obligatoriamente
+oc : Puede requerir aumento de presupuesto o reducción de alcance/calidad
+oi : No hay impacto en otros factores
+
+p : ¿Qué es un interesado (stakeholder)?
+oi : Solo el cliente final
+oc : Persona o grupo que puede afectar o verse afectado por el proyecto
+oi : Únicamente los programadores
+
+p : Ejemplo de interesado interno del proyecto
+oc : Equipo de desarrollo
+oi : Gobierno nacional
+oi : Clientes de la competencia
+
+p : Una característica esencial de todo proyecto
+oi : Duración infinita
+oc : Objetivos claros y medibles
+oi : Presupuesto ilimitado
+
+p : ¿Cuál de estas fases pertenece al ciclo de vida de un proyecto?
+oc : Monitoreo y control
+oi : Mercadotecnia
+oi : Mantenimiento postventa sin fin
+
+p : ¿Qué fase incluye la definición de alcance y recursos?
+oi : Cierre
+oc : Planificación
+oi : Ejecución
+
+p : ¿Qué fase implica la entrega final y liberación de recursos?
+oi : Ejecución
+oc : Cierre
+oi : Inicio
+
+p : En un ciclo de vida adaptativo, ¿cuándo se define el alcance detallado de cada iteración?
+oi : Al finalizar todo el proyecto
+oc : Al inicio de cada iteración
+oi : Nunca se define
+
+p : ¿Cuál es un ejemplo de herramienta de control de versiones?
+oi : Trello
+oc : Git
+oi : Slack
+
+p : ¿Qué tipo de herramienta es Jira?
+oc : Gestión de proyectos y ágil
+oi : Editor de imágenes
+oi : Lenguaje de programación
+
+p : ¿Qué busca la integración y entrega continua (CI/CD)?
+oi : Documentar manualmente cada cambio
+oc : Automatizar pruebas, compilaciones y despliegues
+oi : Aumentar reuniones
+
+p : ¿Cuál es una característica clave de las herramientas de gestión?
+oc : Colaboración en tiempo real
+oi : Dependencia de un único dispositivo
+oi : Falta de integración con otras herramientas
+
+p : ¿Qué documento resume buenas prácticas de dirección de proyectos?
+oi : ISO 9001
+oc : Guía PMBOK
+oi : UML 2.0
+
+p : ¿Cuántos grupos de procesos define el PMBOK?
+oi : 3
+oi : 8
+oc : 5
+
+p : ¿Cuántas áreas de conocimiento define el PMBOK (5ª ed.)?
+oi : 8
+oi : 12
+oc : 10
+
+p : En el ejemplo del Sistema de Gestión de Inventario, ¿cuál es una restricción indicada?
+oc : Presupuesto máximo de USD 18.000
+oi : Uso obligatorio de inteligencia artificial
+oi : Equipo de más de 10 personas
+
+p : Según el ejemplo, ¿qué tarea pertenece a la fase de ejecución?
+oi : Reunión inicial con el cliente
+oc : Desarrollo del sistema en módulos
+oi : Firma del acta de aceptación
+
+p : ¿Qué se realiza en la fase de monitoreo y control del ejemplo?
+oi : Selección de herramientas tecnológicas
+oc : Revisión semanal de avances y control de calidad
+oi : Capacitación a usuarios
+
+p : Un beneficio de dominar la gestión de proyectos para un programador es:
+oc : Participar en decisiones estratégicas y estimar costos
+oi : Evitar la interacción con el negocio
+oi : Ignorar la dimensión económica
+
+p : Un resultado posible de un proyecto puede ser:
+oc : Un servicio o capacidad de realizar un servicio
+oi : Una tarea repetitiva diaria
+oi : Una simple reunión de equipo
+
+p : ¿Cuál es una característica fundamental de todo proyecto?
+oi : Se realiza sin objetivos definidos
+oc : Posee recursos limitados
+oi : No tiene incertidumbre
+
+p : ¿Qué diferencia a un proyecto de un proceso permanente?
+oi : Los proyectos no requieren planificación
+oc : Los proyectos tienen un final definido
+oi : Los procesos siempre generan un resultado único
+
+p : ¿Qué factor puede aumentar si el cronograma se acorta?
+oi : La cantidad de interesados
+oc : El presupuesto
+oi : El alcance
+
+p : ¿Qué rol es responsable de liderar al equipo para alcanzar los objetivos?
+oi : Patrocinador
+oc : Director del proyecto
+oi : Usuario final
+
+p : ¿Cuál de estos es un ejemplo de producto de un proyecto?
+oc : Un documento de investigación concluido
+oi : Una reunión diaria recurrente
+oi : El mantenimiento de una impresora
+
+p : En la fase de inicio, ¿qué actividad es clave?
+oc : Definir objetivos y viabilidad
+oi : Ejecutar pruebas unitarias
+oi : Capacitar a los usuarios finales
+
+p : ¿Qué se busca en la fase de planificación?
+oi : Firmar el acta de aceptación
+oc : Desarrollar el plan de proyecto con alcance y recursos
+oi : Entregar el producto final
+
+p : En la fase de cierre, una actividad típica es:
+oi : Asignar nuevas tareas
+oc : Documentar lecciones aprendidas
+oi : Definir el presupuesto
+
+p : ¿Qué tipo de impacto pueden tener los proyectos más allá de su duración?
+oc : Social, económico y ambiental
+oi : Ninguno, su efecto termina con el proyecto
+oi : Únicamente financiero a corto plazo
+
+p : ¿Cuál de estos NO es un grupo de procesos del PMBOK?
+oi : Planificación
+oi : Ejecución
+oc : Comercialización
+
+p : ¿Qué área de conocimiento se encarga de gestionar los riesgos?
+oi : Gestión del Alcance
+oc : Gestión de los Riesgos
+oi : Gestión de las Comunicaciones
+
+p : ¿Cuál de estas áreas pertenece al PMBOK?
+oc : Gestión de la Calidad del Proyecto
+oi : Gestión de Publicidad
+oi : Gestión de Ventas
+
+p : ¿Qué área se ocupa de la comunicación con interesados?
+oi : Gestión de Recursos Humanos
+oc : Gestión de las Comunicaciones
+oi : Gestión de Adquisiciones
+
+p : ¿Qué herramienta facilita documentación y coordinación centralizada?
+oi : Jenkins
+oc : Confluence
+oi : Git
+
+p : ¿Cuál es una herramienta de gestión ágil?
+oi : Photoshop
+oi : MySQL
+oc : ClickUp
+
+p : ¿Qué herramienta se usa para integración y entrega continua?
+oi : Excel
+oc : GitHub Actions
+oi : Word
+
+p : ¿Qué característica NO es clave en las herramientas de gestión?
+oi : Escalabilidad
+oi : Integración con otras herramientas
+oc : Dependencia exclusiva de un solo dispositivo local
+
+p : En un ciclo de vida predictivo, ¿cuándo se define el alcance del producto?
+oc : Al inicio del proyecto
+oi : Al final de cada iteración
+oi : Nunca se define claramente
+
+p : ¿Qué ventaja tiene comprender el ciclo de vida de un proyecto?
+oi : Permite evitar la planificación
+oc : Facilita dirigir y controlar cada fase
+oi : Elimina toda incertidumbre
+
+p : ¿Qué hace la gobernabilidad del proyecto?
+oc : Alinea el proyecto con los objetivos de los interesados
+oi : Limita la comunicación con el cliente
+oi : Reduce la documentación requerida
+
+p : ¿Quién es un interesado externo?
+oc : Proveedor de hosting
+oi : Miembro del equipo de desarrollo
+oi : Director del proyecto
+
+p : ¿Qué recurso es limitado en todo proyecto?
+oc : Tiempo
+oi : Cantidad de ideas
+oi : Motivación del equipo
+
+p : ¿Cuál de estas es una herramienta de control de versiones?
+oi : Notion
+oi : Slack
+oc : GitLab
+
+p : En el ejemplo del Sistema de Inventario, ¿qué entregable pertenece a la fase de cierre?
+oi : Desarrollo de módulos
+oc : Firma del acta de aceptación
+oi : Integración con sistemas de facturación
+
+p : ¿Qué se busca al integrar visión de negocio y tecnología?
+oi : Aumentar solo el código escrito
+oc : Equilibrar calidad, costo y tiempo
+oi : Reducir la comunicación con stakeholders
