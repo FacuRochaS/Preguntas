@@ -1,0 +1,239 @@
+p : ¿Cuál es el objetivo principal de la gestión de la integración del proyecto?
+oc : Coordinar y unificar todos los procesos y actividades de dirección del proyecto
+oi : Crear únicamente el cronograma de tareas
+oi : Redactar manuales de usuario
+oi : Realizar pruebas de software exclusivamente
+
+p : ¿Qué documento autoriza formalmente la existencia de un proyecto?
+oi : Plan de pruebas
+oc : Acta de Constitución del Proyecto
+oi : Documento de requisitos funcionales
+oi : Cronograma de hitos
+
+p : ¿Cuál de los siguientes procesos pertenece a la gestión de la integración?
+oc : Desarrollar el Plan para la Dirección del Proyecto
+oc : Monitorear y Controlar el Trabajo del Proyecto
+oi : Implementar pruebas de unidad
+oi : Diseñar la interfaz de usuario
+
+p : ¿Qué proceso consiste en finalizar todas las actividades de todos los grupos de procesos?
+oi : Control Integrado de Cambios
+oc : Cerrar el Proyecto o Fase
+oi : Planificación de recursos
+oi : Estimación de tiempos
+
+p : ¿Qué rol actúa como puente entre el cliente y el equipo técnico?
+oi : Tester / QA
+oc : Analista funcional
+oi : Desarrollador
+oi : Líder de infraestructura
+
+p : ¿Cuál es una función clave del Project Manager?
+oc : Planificar alcance, tiempo, costos y calidad
+oi : Diseñar la base de datos
+oi : Escribir código en cada módulo
+oi : Ejecutar pruebas manuales
+
+p : ¿Qué tarea corresponde al Tester / QA?
+oc : Diseñar y ejecutar casos de prueba
+oc : Reportar errores o comportamientos inesperados
+oi : Asignar tareas y gestionar el cronograma
+oi : Aprobar el acta de constitución
+
+p : ¿Cuál de las siguientes opciones describe mejor la matriz RACI?
+oc : Herramienta para definir roles y responsabilidades en cada tarea del proyecto
+oi : Diagrama para estimar tiempos y costos
+oi : Metodología de pruebas automatizadas
+oi : Lista de requisitos no funcionales
+
+p : En la matriz RACI, la letra “A” significa:
+oi : Asesor
+oc : Aprobador (Accountable)
+oi : Ayudante
+oi : Analista
+
+p : ¿Cuál de estos NO es un beneficio de un alcance bien definido?
+oi : Permite planificar con precisión
+oi : Establece criterios de éxito
+oc : Aumenta la ambigüedad de los entregables
+oi : Facilita la negociación de funciones
+
+p : ¿Qué documento inicial autoriza formalmente un proyecto e incluye objetivos y recursos?
+oc : Acta de constitución del proyecto
+oi : Prototipo de interfaz
+oi : Documento de pruebas
+oi : Manual de usuario
+
+p : ¿Qué es la Estructura de Desglose del Trabajo (EDT/WBS)?
+oc : Descomposición jerárquica del proyecto en entregables y tareas manejables
+oi : Documento de requisitos no funcionales
+oi : Lista de interesados
+oi : Informe de errores
+
+p : ¿Cuál de las siguientes es una ventaja de crear la EDT?
+oc : Ayuda a definir y organizar con precisión el alcance del proyecto
+oc : Facilita el control de cambios
+oi : Reduce la necesidad de documentar requisitos
+oi : Sustituye el plan de pruebas
+
+p : Un requisito funcional describe:
+oc : Lo que el sistema debe hacer
+oi : La velocidad de respuesta del sistema
+oi : Las restricciones de seguridad
+oi : Las métricas de disponibilidad
+
+p : Un requisito no funcional se refiere a:
+oi : Las acciones que debe realizar el usuario
+oi : Las historias de usuario detalladas
+oc : Las cualidades de rendimiento, seguridad o usabilidad
+oi : El cronograma de actividades
+
+p : ¿Cuál es una fuente común de errores de requisitos?
+oc : Ambigüedad en el enunciado
+oc : Suposiciones no validadas
+oi : Uso de una EDT
+oi : Inclusiones y exclusiones claramente definidas
+
+p : ¿Qué técnica de recopilación de requisitos consiste en observar a los usuarios en su trabajo?
+oi : Entrevistas
+oi : Cuestionarios
+oc : Observación directa (Shadowing)
+oi : Diagramas de flujo
+
+p : ¿Qué herramienta ayuda a evitar que el trabajo se omita o se superponga en un proyecto?
+oc : Estructura de Desglose del Trabajo (EDT/WBS)
+oi : Matriz RACI
+oi : Acta de constitución
+oi : Cronograma de hitos
+
+p : ¿Por qué es importante declarar exclusiones en el alcance?
+oc : Para evitar la expansión incontrolada del alcance (scope creep)
+oi : Para reducir la documentación necesaria
+oi : Para eliminar la necesidad de pruebas de usuario
+oi : Para reemplazar la matriz RACI
+
+p : ¿Qué caracteriza a los requisitos bien documentados?
+oc : Participación activa de los interesados y gestión de cambios
+oi : Uso de lenguaje exclusivamente técnico incomprensible para usuarios
+oi : Ausencia de criterios de aceptación
+oi : Falta de priorización
+
+p : ¿Qué se entiende por estimación de recursos en un proyecto de software?
+oc : Proceso de identificar tipo y cantidad de recursos humanos, tecnológicos y financieros para cada actividad
+oi : Definir exclusivamente el presupuesto del proyecto
+oi : Crear un prototipo de interfaz
+oi : Redactar el acta de constitución
+
+p : ¿Cuál de los siguientes documentos incluye lineamientos para identificar y controlar recursos?
+oc : Plan para la Dirección del Proyecto
+oi : Registro de incidencias
+oi : Documento de casos de prueba
+oi : Manual de usuario
+
+p : ¿Qué son los Factores Ambientales de la Empresa (FAE)?
+oc : Cultura organizacional, disponibilidad de personal y políticas de contratación
+oi : Cronograma detallado de tareas
+oi : Lista de entregables aprobados
+oi : Plan de marketing
+
+p : ¿Qué representan los Activos de los Procesos de la Organización (APO)?
+oc : Políticas previas, bases de datos históricas y lecciones aprendidas
+oi : Presupuesto base del proyecto
+oi : Diagramas de casos de uso
+oi : Prototipos de interfaz
+
+p : Una ventaja de estimar recursos de forma temprana es:
+oc : Detectar restricciones de capacidad o disponibilidad a tiempo
+oi : Evitar la documentación de requisitos
+oi : Eliminar la necesidad de un cronograma
+oi : Disminuir la participación de stakeholders
+
+p : ¿Qué técnica de estimación se basa en experiencia de proyectos anteriores?
+oc : Estimación análoga
+oi : Estimación ascendente
+oi : Estimación de Monte Carlo
+oi : Juicio de expertos únicamente
+
+p : En la estimación paramétrica, ¿qué se utiliza para predecir recursos?
+oc : Relaciones estadísticas o fórmulas basadas en datos históricos
+oi : Opiniones de los desarrolladores
+oi : Únicamente métricas de satisfacción del cliente
+oi : Simulaciones gráficas
+
+p : ¿Qué caracteriza a la estimación ascendente (Bottom-Up)?
+oc : Descomponer el trabajo en tareas pequeñas y estimar recursos para cada una
+oi : Uso de métricas lineales fijas
+oi : Exclusivo para proyectos de infraestructura
+oi : Aplicar promedios de mercado sin análisis
+
+p : ¿Cuál es un ejemplo de recurso tecnológico en un proyecto de software?
+oc : Servidores para desarrollo, pruebas y producción
+oi : Clima laboral
+oi : Estrategia de marketing
+oi : Reuniones de retrospectiva
+
+p : Dentro de la estimación de costos, un costo indirecto sería:
+oc : Alquiler de oficina o coworking
+oi : Salario de programadores asignados
+oi : Licencia específica de base de datos
+oi : Pago a consultor externo exclusivo
+
+p : ¿Qué proceso implica sumar todos los costos estimados en un presupuesto base?
+oc : Determinar el presupuesto
+oi : Planificar la gestión de costos
+oi : Controlar los costos
+oi : Monitorear valor ganado
+
+p : Según el EVM, si el CV (EV − AC) es negativo, significa:
+oc : Se gastó más de lo planificado
+oi : El proyecto está adelantado en cronograma
+oi : No hay variación de costos
+oi : Se incrementó el valor ganado
+
+p : ¿Qué indicador compara el trabajo planificado con el realmente realizado?
+oc : SV (Schedule Variance)
+oi : CPI
+oi : CV
+oi : Valor Real
+
+p : ¿Qué significa un CPI (Índice de Desempeño de Costos) mayor a 1?
+oc : El proyecto gasta menos de lo presupuestado para el desempeño logrado
+oi : El proyecto está retrasado
+oi : Se incrementaron los costos previstos
+oi : El valor planificado es insuficiente
+
+p : En la gestión de tiempos, ¿qué paso sigue a la definición de actividades?
+oc : Secuenciar las actividades
+oi : Cerrar el proyecto
+oi : Establecer el presupuesto
+oi : Identificar stakeholders
+
+p : La técnica PERT se utiliza cuando:
+oc : Hay incertidumbre en la duración de las actividades
+oi : Se dispone de datos históricos exactos y repetibles
+oi : No existen dependencias entre tareas
+oi : Se busca únicamente reducir costos
+
+p : Fórmula PERT para duración esperada:
+oc : (O + 4M + P) / 6
+oi : (O + M + P) / 3
+oi : (O + P) / 2
+oi : (M + P) / 4
+
+p : El método de la Ruta Crítica (CPM) permite:
+oc : Calcular la duración mínima del proyecto y las holguras
+oi : Estimar exclusivamente costos
+oi : Determinar la calidad del producto final
+oi : Identificar solo las actividades de bajo impacto
+
+p : Según la teoría de la triple restricción, si se reduce el tiempo del proyecto:
+oc : Se debe aumentar el costo o reducir el alcance
+oi : Solo se incrementa la calidad
+oi : Se mantiene constante el alcance sin cambios
+oi : Se elimina la necesidad de un cronograma
+
+p : En la triple restricción, la calidad del proyecto:
+oc : Depende del equilibrio entre alcance, tiempo y costo
+oi : Se define únicamente por el presupuesto
+oi : No se ve afectada por cambios de alcance
+oi : Es independiente de las restricciones de tiempo

@@ -1,0 +1,317 @@
+p: ¿Cuál es el principal objetivo de un estudio de factibilidad?
+oi: Definir los requisitos de usuario.
+oi: Documentar los procesos del sistema actual.
+oc: Evaluar si un proyecto puede realizarse con éxito antes de iniciarlo.
+oi: Crear el código del sistema.
+
+p: ¿Qué pregunta busca responder un estudio de factibilidad?
+oi: ¿Quién desarrollará el proyecto?
+oc: ¿Podemos hacer este proyecto?
+oi: ¿Qué lenguaje de programación se usará?
+oi: ¿Qué diseño visual tendrá la aplicación?
+
+p: ¿Por qué es importante evaluar la factibilidad y la viabilidad?
+oc: Porque reduce riesgos y permite tomar decisiones informadas.
+oi: Porque elimina por completo los errores del sistema.
+oi: Porque reemplaza las pruebas de usuario.
+oi: Porque garantiza automáticamente la rentabilidad.
+
+p: ¿Cuál de las siguientes NO es una ventaja de realizar un estudio de factibilidad?
+oi: Reducción de riesgos.
+oi: Optimización de recursos.
+oi: Aumento de probabilidades de éxito.
+oc: Garantiza el éxito sin importar los obstáculos.
+
+p: La factibilidad se refiere a…
+oc: La capacidad de llevar a cabo un proyecto con los recursos y tecnología disponibles.
+oi: La rentabilidad a largo plazo del proyecto.
+oi: La satisfacción del cliente.
+oi: La facilidad de mantenimiento del software.
+
+p: La viabilidad se enfoca principalmente en…
+oi: El diseño de interfaces.
+oc: La rentabilidad y sostenibilidad económica del proyecto.
+oi: La capacitación del personal.
+oi: La compatibilidad de hardware.
+
+p: ¿Qué ocurre si un proyecto es técnicamente posible pero financieramente inviable?
+oc: No es viable, aunque sea factible.
+oi: Es viable y factible.
+oi: Debe realizarse igualmente.
+oi: Se descarta automáticamente sin análisis.
+
+p: ¿Qué elemento debe considerarse tanto en factibilidad como en viabilidad?
+oc: La alineación del proyecto con los objetivos estratégicos.
+oi: Los colores del logo de la empresa.
+oi: El diseño visual del sistema.
+oi: La estructura del menú principal.
+
+p: ¿Cuál de los siguientes tipos de factibilidad analiza los recursos tecnológicos disponibles?
+oc: Factibilidad técnica.
+oi: Factibilidad operativa.
+oi: Factibilidad económica.
+oi: Factibilidad social.
+
+p: ¿Qué se evalúa en la factibilidad técnica?
+oc: Hardware, software, rendimiento y seguridad.
+oi: Solo los recursos financieros.
+oi: Únicamente la aceptación del usuario.
+oi: La estructura de marketing.
+
+p: ¿Qué busca la evaluación de hardware?
+oi: Evaluar la estética del equipo.
+oc: Verificar capacidad, compatibilidad y estabilidad de los dispositivos.
+oi: Sustituir el mantenimiento.
+oi: Medir el consumo eléctrico.
+
+p: ¿Cuál es un ejemplo de evaluación de hardware en factibilidad técnica?
+oc: Comprobar si los servidores soportan la nueva base de datos.
+oi: Medir la temperatura ambiente de la sala de servidores.
+oi: Analizar la demanda del mercado.
+oi: Revisar la satisfacción del cliente.
+
+p: En la factibilidad técnica, ¿qué implica el “desarrollo propio”?
+oc: Crear el software internamente con recursos propios.
+oi: Comprar un software comercial.
+oi: Tercerizar la administración.
+oi: Instalar hardware de terceros.
+
+p: En la factibilidad técnica, ¿qué es la “tercerización”?
+oi: Crear software interno.
+oc: Contratar un proveedor externo para desarrollar el software.
+oi: Vender licencias del sistema.
+oi: Desarrollar hardware especializado.
+
+p: ¿Qué implica la “parametrización” de software?
+oc: Ajustar un software existente a las necesidades del proyecto.
+oi: Crear un software desde cero.
+oi: Traducir un software a otro idioma.
+oi: Cambiar el diseño visual del sistema.
+
+p: ¿Por qué es importante la compatibilidad del software?
+oc: Evita problemas de integración entre sistemas actuales y nuevos.
+oi: Mejora el diseño gráfico.
+oi: Incrementa el marketing del producto.
+oi: Disminuye la necesidad de pruebas.
+
+p: ¿Qué evalúa el procesamiento y rendimiento?
+oc: La capacidad del sistema para manejar carga de trabajo sin pérdida de rendimiento.
+oi: La aceptación de los usuarios.
+oi: Los costos del proyecto.
+oi: El diseño del formulario principal.
+
+p: ¿Qué garantiza la evaluación de seguridad y escalabilidad?
+oc: Que el sistema sea seguro y pueda crecer según la demanda.
+oi: Que el sistema tenga buena estética.
+oi: Que el software sea barato.
+oi: Que los usuarios se capaciten solos.
+
+p: ¿Cuál de las siguientes herramientas sirve para estandarizar tecnologías dentro de una organización?
+oc: Matriz de Homogeneización.
+oi: Flujo de Caja Descontado.
+oi: Diagrama de Gantt.
+oi: ROI.
+
+p: ¿Qué permite un análisis de compatibilidad de hardware y software?
+oc: Verificar si los sistemas actuales pueden trabajar con nuevas soluciones.
+oi: Estimar costos financieros.
+oi: Medir satisfacción del cliente.
+oi: Diseñar logos institucionales.
+
+p: ¿Qué es el benchmarking tecnológico?
+oc: Comparar tecnologías para elegir la mejor opción.
+oi: Medir la velocidad de la red.
+oi: Probar el hardware físicamente.
+oi: Medir la aceptación del usuario.
+
+p: ¿Qué propósito tiene una prueba de concepto (PoC)?
+oc: Validar a pequeña escala si una tecnología funcionará antes de invertir más.
+oi: Simular el flujo de caja.
+oi: Medir rentabilidad del proyecto.
+oi: Evaluar satisfacción del cliente.
+
+p: ¿Qué evalúa el estudio de capacidad de procesamiento?
+oc: Si los sistemas actuales soportan la nueva carga de trabajo.
+oi: La estética del software.
+oi: La capacitación del personal.
+oi: El análisis de mercado.
+
+p: ¿Qué mide una simulación de rendimiento?
+oc: El comportamiento del sistema bajo diferentes niveles de carga.
+oi: Los ingresos económicos.
+oi: Las opiniones de los usuarios.
+oi: El diseño de las pantallas.
+
+p: ¿Qué busca la evaluación de escalabilidad y seguridad?
+oc: Garantizar crecimiento futuro y protección frente a amenazas.
+oi: Asegurar compatibilidad de fuentes tipográficas.
+oi: Reducir el costo de hardware.
+oi: Aumentar la velocidad de desarrollo.
+
+p: ¿Qué analiza la factibilidad operativa?
+oc: La capacidad de la organización para adoptar y usar el sistema eficazmente.
+oi: La rentabilidad financiera.
+oi: El diseño de interfaz.
+oi: El presupuesto de marketing.
+
+p: ¿Qué busca la factibilidad operativa en cuanto al personal?
+oc: Verificar si el personal tiene las habilidades necesarias para usar el sistema.
+oi: Medir su satisfacción laboral.
+oi: Evaluar su salario.
+oi: Sustituir empleados por software.
+
+p: ¿Qué pregunta clave evalúa la factibilidad operativa?
+oc: ¿Los usuarios están dispuestos a aceptar el nuevo sistema?
+oi: ¿Cuántos errores tiene el código fuente?
+oi: ¿Qué color tendrá la interfaz?
+oi: ¿Qué tipo de base de datos se usará?
+
+p: ¿Qué significa evaluar los recursos operativos?
+oc: Verificar si existen recursos humanos y tecnológicos suficientes.
+oi: Revisar la publicidad del sistema.
+oi: Evaluar las ganancias netas.
+oi: Calcular la demanda del mercado.
+
+p: ¿Por qué es importante evaluar el momento de implementación?
+oc: Para evitar interrupciones en las operaciones diarias.
+oi: Para reducir el presupuesto.
+oi: Para aumentar la carga del personal.
+oi: Para posponer indefinidamente el proyecto.
+
+p: ¿Qué se busca con la simulación de escenarios en factibilidad operativa?
+oc: Identificar posibles problemas antes del despliegue.
+oi: Calcular el ROI.
+oi: Elegir un lenguaje de programación.
+oi: Reducir los costos publicitarios.
+
+p: ¿Cuál de los siguientes NO es un elemento clave de la factibilidad operativa?
+oi: Evaluación tecnológica.
+oi: Evaluación de recursos humanos.
+oi: Aceptación del usuario.
+oc: Análisis del flujo de caja descontado.
+
+p: ¿Qué factor se analiza al revisar la preparación del sitio y equipos?
+oc: Que las instalaciones estén listas para el nuevo sistema.
+oi: Que los usuarios conozcan el diseño.
+oi: Que el software sea barato.
+oi: Que las políticas laborales sean flexibles.
+
+p: ¿Por qué la usabilidad es un factor importante?
+oc: Garantiza que los usuarios puedan usar el sistema sin frustraciones.
+oi: Reduce los costos de mantenimiento.
+oi: Elimina la necesidad de capacitación.
+oi: Aumenta la publicidad del software.
+
+p: ¿Qué son las conversiones de datos?
+oc: Migrar correctamente los datos del sistema antiguo al nuevo.
+oi: Crear informes de ventas.
+oi: Capacitar a los usuarios.
+oi: Analizar encuestas.
+
+p: ¿Cuál es el propósito de establecer controles en el sistema?
+oc: Asegurar que el sistema funcione correctamente y esté protegido.
+oi: Hacer más atractiva la interfaz.
+oi: Aumentar la rentabilidad.
+oi: Reducir el tiempo de diseño.
+
+p: ¿Por qué la capacitación de usuarios es esencial?
+oc: Aumenta la adopción, reduce errores y mejora la productividad.
+oi: Disminuye la seguridad del sistema.
+oi: Reemplaza las pruebas de software.
+oi: Sustituye el mantenimiento técnico.
+
+p: ¿Qué debe incluir un plan de capacitación efectivo?
+oc: Necesidades, objetivos, métodos, recursos y evaluación.
+oi: Solo videos de introducción.
+oi: Manuales sin práctica.
+oi: Cursos generales no relacionados.
+
+p: ¿Qué método puede usarse en la capacitación durante teletrabajo?
+oc: Cursos virtuales con módulos de autoaprendizaje.
+oi: Reuniones presenciales obligatorias.
+oi: Correos masivos sin seguimiento.
+oi: Instrucciones por teléfono.
+
+p: ¿Qué recurso de apoyo ayuda a los usuarios a recordar funciones clave?
+oc: Guías rápidas.
+oi: Manual técnico de instalación.
+oi: Informes financieros.
+oi: Publicidades del sistema.
+
+p: ¿Qué recurso permite resolver dudas entre usuarios?
+oc: Foros o comunidades en línea.
+oi: Manual de contabilidad.
+oi: Informes de ventas.
+oi: Scripts de automatización.
+
+p: ¿Cuál es una consecuencia de NO hacer un análisis de factibilidad?
+oc: Riesgo de sobrecostos, retrasos o fracaso del proyecto.
+oi: Mayor seguridad.
+oi: Menor esfuerzo de programación.
+oi: Más recursos financieros.
+
+p: ¿Cuál es un beneficio de la factibilidad operativa?
+oc: Garantiza que los usuarios acepten y usen el sistema.
+oi: Aumenta la complejidad del proyecto.
+oi: Reduce la documentación.
+oi: Elimina los riesgos financieros.
+
+p: ¿Qué tipo de factibilidad incluye la disposición del personal?
+oc: Factibilidad operativa.
+oi: Factibilidad técnica.
+oi: Factibilidad legal.
+oi: Factibilidad ambiental.
+
+p: ¿Qué tipo de factibilidad considera la infraestructura tecnológica?
+oc: Factibilidad técnica.
+oi: Factibilidad operativa.
+oi: Factibilidad financiera.
+oi: Factibilidad humana.
+
+p: ¿Cuál es un ejemplo de viabilidad económica frente a factibilidad económica?
+oc: La viabilidad analiza también el posicionamiento y crecimiento estratégico.
+oi: Ambas son idénticas.
+oi: La factibilidad económica evalúa el diseño visual.
+oi: La viabilidad solo mide la compatibilidad técnica.
+
+p: ¿Qué herramienta se usa para identificar fortalezas y amenazas en la viabilidad?
+oc: Análisis FODA.
+oi: Análisis de punto de equilibrio.
+oi: Flujo de caja descontado.
+oi: Plan de marketing.
+
+p: ¿Qué tipo de herramienta se usa para medir impacto y probabilidad de riesgos?
+oc: Matriz de Riesgo.
+oi: Diagrama de flujo.
+oi: Matriz de homogeneización.
+oi: Mapa de sitio web.
+
+p: ¿Qué demuestra el caso de “Mascota Feliz”?
+oc: Cómo aplicar los tres tipos de factibilidad en un proyecto real.
+oi: Cómo diseñar interfaces gráficas.
+oi: Cómo hacer pruebas unitarias.
+oi: Cómo medir el ROI.
+
+p: En “Mascota Feliz”, ¿qué se evalúa dentro de la factibilidad técnica?
+oc: Hardware, software, seguridad y capacitación.
+oi: Marketing digital.
+oi: Experiencia del cliente.
+oi: Colores del logo.
+
+p: En el caso “Mascota Feliz”, ¿qué aspecto se incluye en la factibilidad operativa?
+oc: La resistencia del personal al cambio.
+oi: El presupuesto de publicidad.
+oi: El análisis de ventas.
+oi: El posicionamiento de marca.
+
+p: ¿Qué determina la factibilidad del proyecto “Mascota Feliz”?
+oc: Si puede ejecutarse con los recursos tecnológicos y humanos actuales.
+oi: Si su logo es atractivo.
+oi: Si tiene muchos seguidores en redes sociales.
+oi: Si tiene apoyo financiero externo.
+
+p: ¿Qué evalúa la viabilidad en “Mascota Feliz”?
+oc: Si el proyecto es rentable y sostenible a largo plazo.
+oi: Si los empleados disfrutan del trabajo.
+oi: Si el diseño es moderno.
+oi: Si la base de datos está limpia.

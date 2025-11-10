@@ -2,95 +2,147 @@
 <html lang="es">
 <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#2563eb" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
     <title>Cuestionarios - Materias</title>
     <!-- Tailwind CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <script>
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker.register("service-worker.js");
+        }
+    </script>
 </head>
 <body class="bg-gray-100 text-gray-900 min-h-screen">
-<div class="max-w-6xl mx-auto p-6">
-    <header class="mb-6">
-        <h1 class="text-3xl font-bold">Cuestionarios · Materias</h1>
-        <p class="text-sm text-gray-600">Seleccioná materia y unidad para comenzar el examen.</p>
+<div class="max-w-6xl mx-auto p-4 sm:p-6">
+    <header class="mb-4 sm:mb-6 flex items-center justify-between gap-2">
+        <div>
+            <h1 class="text-2xl sm:text-3xl font-bold">Cuestionarios · Materias</h1>
+            <p class="text-xs sm:text-sm text-gray-600">Cargá archivos o usá materias predefinidas. Compatible móvil / offline.</p>
+        </div>
+        <button id="btn-toggle-panel" class="sm:hidden px-3 py-2 rounded bg-blue-600 text-white text-sm font-medium" aria-controls="panel" aria-expanded="false">Panel</button>
     </header>
 
-    <div class="grid grid-cols-4 gap-6">
-        <!-- Sidebar -->
-        <aside class="col-span-1 bg-white rounded-xl shadow p-4 sticky top-6 h-[70vh] overflow-auto">
-            <div class="mb-4">
-                <label class="block text-sm font-semibold mb-1">Materia</label>
-                <select id="select-materia" class="w-full border rounded p-2"></select>
-            </div>
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 sm:gap-6">
+        <!-- Sidebar / Panel -->
+        <aside id="panel" class="col-span-1 bg-white rounded-xl shadow p-4 md:sticky md:top-6 max-h-[75vh] overflow-auto transition-transform md:translate-x-0 -translate-x-full md:opacity-100 opacity-0 md:block" aria-label="Panel de control">
+            <div class="space-y-4">
+                <div class="bg-blue-50 rounded p-3 text-xs text-blue-700">
+                    <p class="leading-snug">Formato archivo: <code>p:</code> pregunta, <code>oc:</code> opción correcta, <code>oi:</code> opción incorrecta.</p>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold mb-1" id="lbl-origen" for="select-origen">Origen de preguntas</label>
+                    <select id="select-origen" class="w-full border rounded p-2 text-sm" aria-labelledby="lbl-origen">
+                        <option value="upload">Archivos locales (.txt)</option>
+                        <option value="materias">Materias (materias.json)</option>
+                    </select>
+                </div>
+                <div id="grupo-materia" class="hidden">
+                    <label class="block text-xs font-semibold mb-1" id="lbl-materia" for="select-materia">Materia</label>
+                    <select id="select-materia" class="w-full border rounded p-2 text-sm" aria-labelledby="lbl-materia"></select>
+                </div>
+                <div id="grupo-archivo" class="hidden">
+                    <label class="block text-xs font-semibold mb-1" id="lbl-archivo" for="select-archivo">Unidad / Archivo (podés elegir varios)</label>
+                    <div class="flex items-center gap-2">
+                        <select id="select-archivo" class="w-full border rounded p-2 text-sm" aria-labelledby="lbl-archivo" multiple size="5"></select>
+                        <button id="btn-select-all-archivos" class="px-2 py-1 text-xs border rounded" title="Seleccionar todos">Todos</button>
+                    </div>
+                </div>
+                <div id="grupo-upload">
+                    <label class="block text-xs font-semibold mb-1">Subir archivos (.txt)</label>
+                    <input type="file" id="input-archivos" multiple accept=".txt" class="border p-2 rounded w-full text-sm" />
+                </div>
 
-            <div class="mb-4">
-                <label class="block text-sm font-semibold mb-1">Unidad / Archivo</label>
-                <select id="select-archivo" class="w-full border rounded p-2"></select>
-            </div>
+                <div class="flex flex-wrap gap-2">
+                    <button id="btn-cargar" class="flex-1 py-2 rounded bg-blue-600 text-white font-semibold text-sm hover:bg-blue-700">Cargar</button>
+                    <button id="btn-empezar" class="flex-1 py-2 rounded bg-green-600 text-white font-semibold text-sm hover:bg-green-700">Empezar</button>
+                </div>
 
-            <div class="flex gap-2">
-                <button id="btn-cargar" class="flex-1 py-2 rounded bg-blue-600 text-white font-semibold hover:bg-blue-700">Cargar preguntas</button>
-                <button id="btn-empezar" class="flex-1 py-2 rounded bg-green-600 text-white font-semibold hover:bg-green-700">Empezar</button>
-            </div>
+                <div class="space-y-2 pt-2 border-t">
+                    <label class="flex items-center gap-2 text-sm">
+                        <input type="checkbox" id="chk-modo-estudio" class="accent-blue-600" />
+                        <span>Modo estudio (ver correctas al responder)</span>
+                    </label>
+                    <label class="flex items-center gap-2 text-sm">
+                        <input type="checkbox" id="chk-retomar" class="accent-blue-600" />
+                        <span>Retomar última sesión</span>
+                    </label>
+                    <label class="flex items-center gap-2 text-sm">
+                        <input type="checkbox" id="chk-mezclar-preguntas" class="accent-blue-600" checked />
+                        <span>Mezclar preguntas (orden aleatorio)</span>
+                    </label>
+                    <label class="flex items-center gap-2 text-sm">
+                        <input type="checkbox" id="chk-mezclar-opciones" class="accent-blue-600" checked />
+                        <span>Mezclar opciones dentro de cada pregunta</span>
+                    </label>
+                </div>
 
-            <hr class="my-4">
-
-            <div>
-                <h3 class="font-semibold mb-2">Historial</h3>
-                <div id="historial" class="text-sm space-y-2"></div>
+                <div class="space-y-1 pt-2 border-t">
+                    <h3 class="font-semibold text-sm">Historial</h3>
+                    <div id="historial" class="text-xs space-y-2"></div>
+                    <button id="btn-limpiar-historial" class="text-xs text-red-600 hover:underline">Limpiar historial</button>
+                </div>
             </div>
         </aside>
 
         <!-- Main -->
-        <main class="col-span-3 bg-white rounded-xl shadow p-6 min-h-[70vh]">
+        <main class="col-span-1 md:col-span-3 bg-white rounded-xl shadow p-4 sm:p-6 min-h-[70vh]">
             <div id="pantalla-inicial">
-                <h2 class="text-xl font-semibold mb-2">Instrucciones</h2>
-                <p class="text-gray-700 mb-4">Elegí una materia y una unidad (archivo .txt). Podés cargar las preguntas y empezar el cuestionario. Las opciones se muestran aleatoriamente. Las preguntas pueden tener una o varias respuestas correctas.</p>
-                <div class="grid grid-cols-3 gap-4">
-                    <div class="p-4 bg-gray-50 rounded">
-                        <div class="text-sm text-gray-500">Preguntas cargadas</div>
-                        <div id="info-total" class="text-2xl font-bold">0</div>
+                <h2 class="text-lg sm:text-xl font-semibold mb-2">Instrucciones</h2>
+                <p class="text-gray-700 mb-4 text-sm">Elegí el origen y cargá las preguntas. Las opciones se mezclan. Puede haber múltiples respuestas correctas. En móvil se oculta el panel (botón arriba).</p>
+                <div class="grid grid-cols-3 gap-2 sm:gap-4">
+                    <div class="p-3 sm:p-4 bg-gray-50 rounded">
+                        <div class="text-[10px] sm:text-xs text-gray-500">Preguntas cargadas</div>
+                        <div id="info-total" class="text-xl sm:text-2xl font-bold">0</div>
                     </div>
-                    <div class="p-4 bg-gray-50 rounded">
-                        <div class="text-sm text-gray-500">Contestadas bien</div>
-                        <div id="info-bien" class="text-2xl font-bold">0</div>
+                    <div class="p-3 sm:p-4 bg-gray-50 rounded">
+                        <div class="text-[10px] sm:text-xs text-gray-500">Contestadas bien</div>
+                        <div id="info-bien" class="text-xl sm:text-2xl font-bold">0</div>
                     </div>
-                    <div class="p-4 bg-gray-50 rounded">
-                        <div class="text-sm text-gray-500">Contestadas mal</div>
-                        <div id="info-mal" class="text-2xl font-bold">0</div>
+                    <div class="p-3 sm:p-4 bg-gray-50 rounded">
+                        <div class="text-[10px] sm:text-xs text-gray-500">Contestadas mal</div>
+                        <div id="info-mal" class="text-xl sm:text-2xl font-bold">0</div>
                     </div>
                 </div>
             </div>
 
             <div id="quiz-area" class="hidden">
-                <div class="flex items-center justify-between mb-4">
+                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-3">
                     <div>
-                        <div class="text-sm text-gray-500">Pregunta <span id="indice">0</span>/<span id="total"></span></div>
-                        <h3 id="texto-pregunta" class="text-lg font-semibold mt-1"></h3>
+                        <div class="text-xs text-gray-500">Pregunta <span id="indice">0</span>/<span id="total"></span></div>
+                        <h3 id="texto-pregunta" class="text-base sm:text-lg font-semibold mt-1"></h3>
                     </div>
                     <div class="text-right">
-                        <div class="text-sm text-gray-500">Puntaje acumulado</div>
-                        <div id="puntaje-acumulado" class="text-2xl font-bold">0.00</div>
+                        <div class="text-xs text-gray-500">Puntaje acumulado</div>
+                        <div id="puntaje-acumulado" class="text-xl sm:text-2xl font-bold">0.00</div>
                     </div>
                 </div>
-
-                <form id="form-opciones" class="space-y-2 mb-4"></form>
-
-                <div class="flex justify-between items-center">
-                    <div class="text-sm text-gray-600">Seleccioná las opciones y presioná <span class="font-semibold">Siguiente</span></div>
-                    <div class="flex gap-2">
-                        <button id="btn-anterior" class="px-4 py-2 rounded bg-gray-200 hover:bg-gray-300">Anterior</button>
-                        <button id="btn-siguiente" class="px-4 py-2 rounded bg-blue-600 text-white hover:bg-blue-700">Siguiente</button>
+                <div class="w-full h-2 bg-gray-200 rounded overflow-hidden mb-3" aria-label="Barra de progreso">
+                    <div id="barra-progreso" class="h-full bg-blue-600 w-0 transition-all"></div>
+                </div>
+                <form id="form-opciones" class="space-y-2 mb-4" aria-label="Opciones de la pregunta"></form>
+                <div class="flex flex-wrap gap-2 justify-between items-center">
+                    <div class="text-[11px] sm:text-sm text-gray-600">Seleccioná las opciones y luego <span class="font-semibold">Siguiente</span></div>
+                    <div class="flex flex-wrap gap-2">
+                        <button id="btn-marcar" class="px-3 py-2 rounded bg-yellow-400 text-gray-900 text-sm font-medium hover:bg-yellow-500" title="Marcar para revisar más tarde">Marcar</button>
+                        <button id="btn-anterior" class="px-3 py-2 rounded bg-gray-200 text-sm hover:bg-gray-300">Anterior</button>
+                        <button id="btn-siguiente" class="px-3 py-2 rounded bg-blue-600 text-white text-sm hover:bg-blue-700">Siguiente</button>
+                        <button id="btn-ir-marcadas" class="px-3 py-2 rounded bg-purple-600 text-white text-sm hover:bg-purple-700" title="Ir a marcadas">Marcadas (<span id="cant-marcadas">0</span>)</button>
                     </div>
                 </div>
             </div>
 
             <div id="resultado" class="hidden mt-4">
-                <h2 class="text-2xl font-bold">Resultado</h2>
-                <p class="mt-2">Puntaje: <span id="puntaje-final" class="font-semibold">0</span> / <span id="puntaje-maximo">0</span> — <span id="porcentaje">0%</span></p>
-                <div class="mt-4">
-                    <button id="btn-reiniciar" class="px-4 py-2 rounded bg-green-600 text-white hover:bg-green-700">Volver a empezar</button>
+                <h2 class="text-xl sm:text-2xl font-bold">Resultado</h2>
+                <p class="mt-2 text-sm">Puntaje: <span id="puntaje-final" class="font-semibold">0</span> / <span id="puntaje-maximo">0</span> — <span id="porcentaje">0%</span></p>
+                <div class="mt-4 flex flex-wrap gap-2">
+                    <button id="btn-reiniciar" class="px-4 py-2 rounded bg-green-600 text-white text-sm hover:bg-green-700">Volver a empezar</button>
+                    <button id="btn-exportar" class="px-4 py-2 rounded bg-blue-600 text-white text-sm hover:bg-blue-700" title="Exportar resumen">Exportar resumen</button>
                 </div>
+                <div id="resumen-respuestas" class="mt-4 space-y-2 text-sm"></div>
             </div>
 
         </main>
